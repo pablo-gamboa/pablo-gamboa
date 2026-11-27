@@ -1,62 +1,50 @@
+# Pablo Gamboa
 
-<h1 align="center">Hola, soy Pablo Gamboa </h1>
+**Ingeniería en Informática | Desarrollo de software**
 
-<h3 align="center">Full Stack Developer | Ingeniería en Informática</h3>
+Santiago, Chile
 
-<p align="center">
-  Santiago, Chile 🇨🇱
-</p>
+## Sobre mí
 
----
+Formación en Ingeniería en Informática en Duoc UC, con interés en el desarrollo de software, las bases de datos y la inteligencia artificial. He participado en proyectos que abarcan desde el levantamiento de requerimientos hasta el diseño, implementación y despliegue de soluciones tecnológicas.
 
-##  Sobre mí
+Actualmente busco oportunidades para aportar mis conocimientos y seguir creciendo profesionalmente.
 
-Soy desarrollador de software con formación en Ingeniería en Informática en Duoc UC, interesado en el desarrollo Full Stack, la inteligencia artificial y la creación de soluciones tecnológicas.
+## Proyectos destacados
 
-- Desarrollo de aplicaciones web.
-- Diseño y gestión de bases de datos.
-- Inteligencia artificial y agentes basados en LLM.
-- Metodologías ágiles y gestión de proyectos.
-- Aprendizaje continuo de nuevas tecnologías.
+### [Sistema de Gestión Hotelera - Hotel & Centro de Eventos El Almendro](https://github.com/pablo-gamboa/Sistema-Web-Hotel-El-Almendro)
 
-##  Tecnologías y herramientas
+Plataforma web Full Stack para centralizar y digitalizar procesos operativos hoteleros, con módulos de inventario, proyectos, mantenciones y gestión de tareas.
 
-### Lenguajes de programación
+**Rol:** Desarrollador Full Stack y Scrum Master.
 
-![Lenguajes](https://skillicons.dev/icons?i=js,python,html,css)
+**Tecnologías:** JavaScript, HTML, CSS, PostgreSQL, Supabase y Vercel.
 
-### Bases de datos y servicios cloud
+[Ver código y documentación](https://github.com/pablo-gamboa/Sistema-Web-Hotel-El-Almendro) · Versión de portafolio con datos simulados.
 
-![Bases de datos](https://skillicons.dev/icons?i=mysql,postgres,supabase,firebase,azure,vercel)
+### Otros proyectos
 
-### Herramientas de desarrollo
+| Proyecto | Tecnologías |
+| --- | --- |
+| Agente inteligente de RRHH | Python, LangChain, RAG, FAISS, Streamlit |
+| Detección de fraudes digitales | Hadoop, Spark, Azure, Power BI |
 
-![Herramientas](https://skillicons.dev/icons?i=git,github,vscode,postman)
+Los repositorios de estos proyectos aún no están publicados en este perfil.
 
-##  Proyectos destacados
+## Tecnologías y herramientas
 
-- **Hotel El Almendro:** Sistema web de gestión de mantenimiento e inventario.
-- **Agente inteligente de RRHH:** Asistente basado en LLM, RAG y LangChain.
-- **Big Data:** Diseño de una solución para la detección de patrones de fraudes digitales en Chile.
+**Desarrollo web y programación**
 
----
+![Lenguajes y frontend](https://skillicons.dev/icons?i=js,ts,python,java,html,css,tailwind,angular)
 
+**Bases de datos y servicios cloud**
+
+![Bases de datos y cloud](https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase,azure,vercel)
+
+**Herramientas de desarrollo**
+
+![Herramientas](https://skillicons.dev/icons?i=git,github,githubactions,vscode,postman)
 
 ## Contacto
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pablo-andres-gamboa-huechucoy-88b728357/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
-
-<p align="center">
-  📧 Correo profesional: <code>pgamboa812@gmail.com</code>
-</p>
-
----
-
-<p align="center">
-  Gracias por visitar mi perfil.
-</p>
-
+[LinkedIn](https://www.linkedin.com/in/pablo-andr%C3%A9s-gamboa-huechucoy-88b728357/) · [Correo profesional](mailto:pgamboa812@gmail.com)
