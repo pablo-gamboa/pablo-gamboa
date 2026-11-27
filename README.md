@@ -22,13 +22,13 @@ Plataforma web Full Stack para centralizar y digitalizar procesos operativos hot
 
 [Ver código y documentación](https://github.com/pablo-gamboa/Sistema-Web-Hotel-El-Almendro) · Versión de portafolio con datos simulados.
 
-### Agente Inteligente de RRHH - LLM y RAG
+### [Agente Inteligente de RRHH - LLM y RAG](https://github.com/pablo-gamboa/Agente-Inteligente-RRHH)
 
 Asistente de consultas documentales mediante recuperación semántica y generación de respuestas contextualizadas, con identificación de fuentes y ejecución por consola.
 
 **Tecnologías:** Python, LangChain, FAISS, GitHub Models y GPT-4o-mini.
 
-[Ver repositorio](https://github.com/pablo-gamboa/Agente-Inteligente-RRHH) · Acceso privado temporal mientras se verifica la ejecución.
+[Ver repositorio](https://github.com/pablo-gamboa/Agente-Inteligente-RRHH) · Proyecto académico con documentación técnica y evidencias originales de funcionamiento.
 
 ## Tecnologías y herramientas
 
