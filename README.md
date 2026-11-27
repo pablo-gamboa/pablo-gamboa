@@ -46,4 +46,5 @@ Asistente de consultas documentales mediante recuperación semántica y generaci
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/pablo-andr%C3%A9s-gamboa-huechucoy-88b728357/) · [Correo profesional](mailto:pgamboa812@gmail.com)
+- **LinkedIn:** [Perfil profesional](https://www.linkedin.com/in/pablo-andr%C3%A9s-gamboa-huechucoy-88b728357/)
+- **Correo profesional:** `pgamboa812@gmail.com`
